@@ -1,0 +1,4 @@
+[
+  {"id": 1, "pizzaName": "Margherita", "description": "Tomato, mozzarella, basil", "price": 8.5, "imageUrl": "https://example.com/margherita.jpg"},
+  {"id": 2, "pizzaName": "Pepperoni", "description": "Tomato, mozzarella, pepperoni", "price": 9.5, "imageUrl": "https://example.com/pepperoni.jpg"}
+]
